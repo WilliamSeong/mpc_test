@@ -9,3 +9,6 @@ ark-ff = "0.3.0"
 ark-bls12-381 = "0.3"
 rand = "0.9.2"
 rand_chacha = "0.9.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+hex = "0.4"
